@@ -1,0 +1,52 @@
+40 runs (10 bad, 30 good)
+
+| Limits | ratio | min requests | min gap | window | warm-up | Bad stopped | Good stopped by mistake |
+|---|---|---|---|---|---|---|---|
+| A: example rule | 2.0 | 200 | 0 pt | whole run | 0 min | 8 of 10 | 17 of 30 |
+| B: last 3 minutes only | 2.0 | 200 | 0 pt | 3 min | 0 min | 10 of 10 | 24 of 30 |
+| C: B + gap of 1 point | 2.0 | 200 | 1 pt | 3 min | 0 min | 5 of 10 | 1 of 30 |
+| D: C + skip first minute | 2.0 | 200 | 1 pt | 3 min | 1 min | 5 of 10 | 0 of 30 |
+| E: whole run, skip 2 min, gap 0.5 | 2.0 | 200 | 0.5 pt | whole run | 2 min | 6 of 10 | 2 of 30 |
+| F: E with ratio 3 (chosen) | 3.0 | 200 | 0.5 pt | whole run | 2 min | 6 of 10 | 1 of 30 |
+
+Chosen rule: F: E with ratio 3 (chosen)
+  R01 good  go on (never stopped)    ok
+  R02 good  go on (never stopped)    ok
+  R03 good  go on (never stopped)    ok
+  R04 bad   stop at minute 4         ok
+  R05 good  go on (never stopped)    ok
+  R06 good  go on (never stopped)    ok
+  R07 good  go on (never stopped)    ok
+  R08 bad   go on (never stopped)    MISTAKE
+  R09 good  go on (never stopped)    ok
+  R10 good  go on (never stopped)    ok
+  R11 good  stop at minute 3         MISTAKE
+  R12 bad   go on (never stopped)    MISTAKE
+  R13 good  go on (never stopped)    ok
+  R14 good  go on (never stopped)    ok
+  R15 good  go on (never stopped)    ok
+  R16 good  go on (never stopped)    ok
+  R17 bad   stop at minute 3         ok
+  R18 good  go on (never stopped)    ok
+  R19 good  go on (never stopped)    ok
+  R20 good  go on (never stopped)    ok
+  R21 good  go on (never stopped)    ok
+  R22 bad   go on (never stopped)    MISTAKE
+  R23 good  go on (never stopped)    ok
+  R24 good  go on (never stopped)    ok
+  R25 good  go on (never stopped)    ok
+  R26 bad   stop at minute 7         ok
+  R27 good  go on (never stopped)    ok
+  R28 good  go on (never stopped)    ok
+  R29 good  go on (never stopped)    ok
+  R30 bad   stop at minute 6         ok
+  R31 good  go on (never stopped)    ok
+  R32 good  go on (never stopped)    ok
+  R33 bad   go on (never stopped)    MISTAKE
+  R34 good  go on (never stopped)    ok
+  R35 good  go on (never stopped)    ok
+  R36 good  go on (never stopped)    ok
+  R37 bad   stop at minute 3         ok
+  R38 good  go on (never stopped)    ok
+  R39 bad   stop at minute 3         ok
+  R40 good  go on (never stopped)    ok

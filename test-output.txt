@@ -1,0 +1,9 @@
+test_goes_on_when_both_versions_have_the_same_errors (tests.test_canary_rule.TestRule.test_goes_on_when_both_versions_have_the_same_errors) ... ok
+test_goes_on_with_too_few_requests (tests.test_canary_rule.TestRule.test_goes_on_with_too_few_requests) ... ok
+test_skips_warm_up_minutes (tests.test_canary_rule.TestRule.test_skips_warm_up_minutes) ... ok
+test_stops_when_new_version_clearly_has_more_errors (tests.test_canary_rule.TestRule.test_stops_when_new_version_clearly_has_more_errors) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK
